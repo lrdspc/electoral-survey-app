@@ -1,0 +1,42 @@
+{
+  "name": "eleitoral-survey-app",
+  "version": "1.0.0",
+  "description": "Aplicação PWA para pesquisas eleitorais e análise de mandato",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:e2e": "cypress run",
+    "cypress:open": "cypress open"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.11.0",
+    "@emotion/styled": "^11.11.0",
+    "@mui/material": "^5.13.0",
+    "@supabase/supabase-js": "^2.0.0",
+    "@tanstack/react-query": "^5.84.1",
+    "@tanstack/react-query-devtools": "^5.84.1",
+    "@vitejs/plugin-react": "^4.0.0",
+    "chart.js": "^4.0.0",
+    "dexie": "^4.0.11",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.0.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.0.0",
+    "vite": "^5.2.0",
+    "workbox-window": "^7.3.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.4.8",
+    "@testing-library/react": "^16.0.0",
+    "@types/react": "^18.2.21",
+    "@types/react-dom": "^18.2.7",
+    "jsdom": "^24.1.1",
+    "typescript": "^5.3.3",
+    "vite-tsconfig-paths": "^4.2.0",
+    "vitest": "^1.5.0",
+    "cypress": "^13.13.1"
+  }
+}
