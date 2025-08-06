@@ -92,3 +92,4 @@ temp/
 sw.js.map
 workbox-*.js
 workbox-*.js.map
+node_modules
